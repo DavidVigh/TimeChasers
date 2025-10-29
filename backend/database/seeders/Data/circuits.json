@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Hungaroring",
+    "length": 4381,
+    "country": "Hungary",
+    "opening_date": 1986
+  },
+  {
+    "id": 2,
+    "name": "Pannonia-Ring",
+    "length": 4740,
+    "country": "Hungary",
+    "opening_date": 1997
+  },
+  {
+    "id": 3,
+    "name": "Euroring",
+    "length": 2750,
+    "country": "Hungary",
+    "opening_date": 2002
+  },
+  {
+    "id": 4,
+    "name": "Silverstone Circuit",
+    "length": 5891,
+    "country": "UK",
+    "opening_date": 1948
+  },
+  {
+    "id": 5,
+    "name": "N\u00fcrburgring Nordschleife",
+    "length": 20832,
+    "country": "Germany",
+    "opening_date": 1927
+  },
+  {
+    "id": 6,
+    "name": "Monza",
+    "length": 5793,
+    "country": "Italy",
+    "opening_date": 1922
+  },
+  {
+    "id": 7,
+    "name": "Spa-Francorchamps",
+    "length": 7004,
+    "country": "Belgium",
+    "opening_date": 1921
+  },
+  {
+    "id": 8,
+    "name": "Circuit de la Sarthe",
+    "length": 13626,
+    "country": "France",
+    "opening_date": 1923
+  },
+  {
+    "id": 9,
+    "name": "Suzuka Circuit",
+    "length": 5807,
+    "country": "Japan",
+    "opening_date": 1962
+  },
+  {
+    "id": 10,
+    "name": "Circuit of the Americas",
+    "length": 5513,
+    "country": "USA",
+    "opening_date": 2012
+  },
+  {
+    "id": 11,
+    "name": "Interlagos",
+    "length": 4309,
+    "country": "Brazil",
+    "opening_date": 1940
+  },
+  {
+    "id": 12,
+    "name": "Zandvoort",
+    "length": 4307,
+    "country": "Netherlands",
+    "opening_date": 1948
+  },
+  {
+    "id": 13,
+    "name": "Red Bull Ring",
+    "length": 4318,
+    "country": "Austria",
+    "opening_date": 1969
+  },
+  {
+    "id": 14,
+    "name": "Sepang",
+    "length": 5543,
+    "country": "Malaysia",
+    "opening_date": 1999
+  },
+  {
+    "id": 15,
+    "name": "Yas Marina",
+    "length": 5554,
+    "country": "UAE",
+    "opening_date": 2009
+  }
+]

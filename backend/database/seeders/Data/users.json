@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Brandi Hernandez",
+    "username": "brandihernandez59",
+    "email": "brandi.hernandez@gmail.com",
+    "birth": "2003-05-06",
+    "password": "$2b$12$/XaBtFUFgIE6KrViwywxRu6ZL3Distii9k22QkAJTexXylvtapx0e",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "name": "Richard Rivera",
+    "username": "richardrivera91",
+    "email": "richard.rivera@gmail.com",
+    "birth": "1998-02-25",
+    "password": "$2b$12$rjAyZsSzUTjMoEvWZjBwq.plrMBJIogQypHwMAyLYBo/xhpt4P5Tm",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "Randy Ho",
+    "username": "randyho39",
+    "email": "randy.ho@gmail.com",
+    "birth": "2004-08-04",
+    "password": "$2b$12$.JymHqY2Oxvp8AvEWsC7BuoB6wdu4M/zKtksgyuUNgVqbi7sl0EoS",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "name": "Madison Martin",
+    "username": "madisonmartin73",
+    "email": "madison.martin@gmail.com",
+    "birth": "2006-02-20",
+    "password": "$2b$12$csbapyIOISAiiLyS2xcl8u.QeLrlkycdj8qp3MLVr3qwsDL7rr0pK",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 5,
+    "name": "Sharon Hayes",
+    "username": "sharonhayes43",
+    "email": "sharon.hayes@gmail.com",
+    "birth": "1993-01-07",
+    "password": "$2b$12$u/xk0ZtRflT3Sf8LH6nBQusHztaCuNoheLQlgkgyKPzxYXqpBjDQi",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 6,
+    "name": "Maureen Sanchez",
+    "username": "maureensanchez32",
+    "email": "maureen.sanchez@gmail.com",
+    "birth": "1998-11-07",
+    "password": "$2b$12$YLM.C.KJIQ9E/vuR8FijxO9NfVEOUbclmlmzLjYyAF89jXk3tIKKS",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 7,
+    "name": "Aaron Pham",
+    "username": "aaronpham45",
+    "email": "aaron.pham@gmail.com",
+    "birth": "2004-09-30",
+    "password": "$2b$12$R8e2S6mLXcFwW/xKuV3G..fMsNMh3NlerhdkrReB7HkA9ObnEt9W2",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 8,
+    "name": "Angela Walker",
+    "username": "angelawalker76",
+    "email": "angela.walker@gmail.com",
+    "birth": "1989-03-16",
+    "password": "$2b$12$I8ZgSfW8jhwT0UIUxC8PLe4XABvfWzxQprV1Xamrdkq.OwKUW1LtW",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 9,
+    "name": "Robert Durham",
+    "username": "robertdurham4",
+    "email": "robert.durham@gmail.com",
+    "birth": "2006-02-11",
+    "password": "$2b$12$tFO1XghdGCS01rwQ0AMzQuSj5fXD.nkmIGRJsYpyq.DMx/wC0EhKC",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 10,
+    "name": "Craig Bolton",
+    "username": "craigbolton93",
+    "email": "craig.bolton@gmail.com",
+    "birth": "1995-02-03",
+    "password": "$2b$12$iZ6B2eLC7XHo9/nR6TV1NeY0Lve/RYyOGe7vgYACO8d8kG.lQy14K",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 11,
+    "name": "William Sparks",
+    "username": "williamsparks79",
+    "email": "william.sparks@gmail.com",
+    "birth": "1977-11-23",
+    "password": "$2b$12$6DsKjlipFKlWxKs9CYAxJesyISf4Qjj08Ip/UD8GV77.YtGefT0lu",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 12,
+    "name": "Stephanie Cox",
+    "username": "stephaniecox5",
+    "email": "stephanie.cox@gmail.com",
+    "birth": "1997-09-11",
+    "password": "$2b$12$343nJBQ/v.2JeYg8xqAuJOTZsuNAQyGTulo0UO6l/cUMBfzsQDN..",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 13,
+    "name": "Deborah Ramsey",
+    "username": "deborahramsey35",
+    "email": "deborah.ramsey@gmail.com",
+    "birth": "2006-12-22",
+    "password": "$2b$12$CmiutlRgQukOVoFSAz9aCedkml.RGru642XxlZM751ksktmtDeZ2a",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 14,
+    "name": "Tracey Gray",
+    "username": "traceygray5",
+    "email": "tracey.gray@gmail.com",
+    "birth": "1984-06-24",
+    "password": "$2b$12$u18klWbM29lzWnvVS46Aceug/JOWF7V/yXGadroaygLbwlL/SFrq.",
+    "phone": "+3630222822",
+    "role": "user"
+  },
+  {
+    "id": 15,
+    "name": "Yvonne York",
+    "username": "yvonneyork37",
+    "email": "yvonne.york@gmail.com",
+    "birth": "2002-04-04",
+    "password": "$2b$12$9HhE/G3MkoooOpOXTbT8CubYnAFkkb.TgdlmlHZ.A3FpdNYme/FIa",
+    "phone": "+3630222822",
+    "role": "user"
+  }
+]
